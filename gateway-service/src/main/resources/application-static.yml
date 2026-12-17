@@ -1,0 +1,26 @@
+# Profil "static" : routage statique, sans Eureka. L'adresse de chaque service est écrite ici.
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          discovery:
+            locator:
+              enabled: false
+          routes:
+            - id: customers
+              uri: http://localhost:8081
+              predicates:
+                - Path=/api/customers/**
+            - id: products
+              uri: http://localhost:8082
+              predicates:
+                - Path=/api/products/**
+            - id: bills
+              uri: http://localhost:8083
+              predicates:
+                - Path=/api/bills/**
+
+eureka:
+  client:
+    enabled: false
