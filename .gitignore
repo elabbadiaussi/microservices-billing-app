@@ -1,0 +1,12 @@
+# Maven, Node et Angular
+target/
+node_modules/
+dist/
+.angular/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.log
+.env
