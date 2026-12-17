@@ -10,5 +10,6 @@
     <description>Agrégateur : chaque microservice reste une application Spring Boot indépendante</description>
     <modules>
         <module>customer-service</module>
+        <module>inventory-service</module>
     </modules>
 </project>
